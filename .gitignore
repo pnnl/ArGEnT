@@ -1,0 +1,36 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Generated outputs
+out_slurm/
+results/
+tmp/
+*.log
+*.out
+
+# Data and model files
+*.h5
+*.hdf5
+*.ckpt
+*.pth
+*.pt
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.csv
+*.tsv
+*.txt
+
+# Keep dependencies and third-party licenses
+!/requirements.txt
+!/licenses/*.txt
+
+# Local operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini

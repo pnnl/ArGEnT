@@ -1,0 +1,38 @@
+[ArGEnT.model_params]
+dim_Op = 4 # dimension of extra operator input (load and directions)
+dim_query = 4 # channels of query points
+dim_kv = 4 # channels of key/value points
+dim_pos = 3 # channels of positional encoding
+dim_out = 1 # channels of output
+dim_emb = 128 # embedding dim
+num_heads = 4 # number of attention heads
+depth = 2 # depth of transformer / how many layers of attention
+max_freq = 200 # maximum frequency for RoPE (RotaryEmbedding)
+use_MFNN = false # whether to use MFNN for embedding
+activation = "relu" # the activation function 
+use_relu_mlp = false # whether to use ReLU in attention MLP
+
+
+[PointDeepONet.model_params]
+C_cond = 4 # number of global condition parameters
+D_trunk = 4 # dimension of trunk input (xyzd + optional features)
+D_out = 1 # output dimension
+dim = 3 # spatial dimension (2D or 3D)
+branch_hidden = 200 # hidden layer dimension of branch net
+trunk_hidden = 200 # hidden layer dimension of trunk net
+fc_hidden = 200 # hidden layer dimension of fully connected net after trunk-branch interaction
+trunk_enc_dim = 200 # dimension of trunk encoding
+w0 = 10.0 # frequency parameter for first SIREN layer
+
+[Transolver.model_params]
+n_hidden = 128 # hidden layer dimension
+n_layers = 4   # number of Transolver blocks
+space_dim = 8 # channels in the query-point input, specifically, x, y, d, U_inf, V_inf
+fun_dim = 0 # extra non-coordinate features appended before the query coordinates
+n_head = 8 # number of attention heads
+mlp_ratio = 2 # hidden expansion ratio inside the block MLP
+out_dim = 1 # output channels per query point
+slice_num = 32 # number of learned slice tokens used in attention
+unified_pos = 1 # whether to append distance-to-grid positional features
+pos_dim = 3 # dimension of pos used to build the reference grid
+grid_bounds = [[-2.0, 2.0], [-2.0, 2.0], [-1.0, 3.0]] # [min, max] bounds for each positional axis 
