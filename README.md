@@ -430,6 +430,7 @@ If you use the **jet engine bracket** dataset, please also cite both:
 
 ## License
 
-ArGEnT is distributed under the GNU General Public License version 3 (GPL-3.0-only).
-See [LICENSE](LICENSE). Third-party code retains its original license terms and
-copyright notices; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+ArGEnT's original code is licensed under the BSD 2-Clause License.
+See [LICENSE](LICENSE) for the license and PNNL disclaimer. Third-party
+components retain their original license terms and copyright notices;
+see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
