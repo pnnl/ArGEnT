@@ -1,9 +1,9 @@
 # Third-party notices
 
-ArGEnT is distributed under the GNU General Public License version 3
-(GPL-3.0-only); see [LICENSE](LICENSE). This repository also includes code
-from the projects listed below. Their original license terms and copyright
-notices are retained in the accompanying license files.
+ArGEnT's original code is licensed under the BSD 2-Clause License; see
+[LICENSE](LICENSE) for the license and PNNL disclaimer. The third-party
+components listed below retain their original license terms and copyright
+notices, including the LGPL terms for the DeepXDE-derived files.
 
 ## Transolver
 
@@ -45,7 +45,6 @@ The original derivation comments are retained in `ArGEnT/SOAP/soap.py`.
 
 These files include adaptations for ArGEnT's NumPy-based geometry and
 sampling interfaces. File-level attribution notices were added on 2026-10-02.
-The upstream LGPL terms are preserved; the combined ArGEnT project is
-distributed under GPL-3.0-only.
+The upstream LGPL terms remain applicable to these DeepXDE-derived files.
 
 External packages installed through `requirements.txt` retain their own licenses.
