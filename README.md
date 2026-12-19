@@ -229,8 +229,8 @@ Each example folder contains:
 ## Installation
 
 ```bash
-git clone <repo-url>
-cd argent_exp
+git clone https://github.com/pnnl/ArGEnT.git
+cd ArGEnT
 
 # Python ≥ 3.9, PyTorch ≥ 2.0 recommended
 pip install -r requirements.txt
